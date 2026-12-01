@@ -17,3 +17,6 @@ Use the standalone icon or wordmark separately in email signatures. Do not place
 - Combined lockup: https://raw.githubusercontent.com/saintpokwork/nebula-craft-brand-assets/main/email-signature-logo@2x.png
 
 The private Nebula-2.0 source repository remains separate.
+
+- `icon-signal-universal.png` — single-colour Signal Blue-violet symbol with transparency. Intended for email signatures where a fixed image must remain visible on both light and dark backgrounds.
+- Universal email icon URL: https://raw.githubusercontent.com/saintpokwork/nebula-craft-brand-assets/main/icon-signal-universal.png
